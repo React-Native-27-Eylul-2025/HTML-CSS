@@ -1,0 +1,41 @@
+.baslik {
+    color: red;
+    font-size: 64px;
+    font-weight: 400;
+}
+
+.baslik2 {
+    color: green;
+    font-size: 50px;
+    font-weight: 400;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 64px;
+    font-weight: 400;
+}
+
+h2 {
+    color: green;
+    font-size: 50px;
+    font-weight: 400;
+}
+
+#ozel-baslik {
+    color: purple;
+    font-size: x-large;
+    font-weight: 800;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* RENKLER */
+
+/* 
+
+    rgb(255,255,255) -> Beyaz
+
+    rgb(0,0,0) -> siyah
+
+*/
